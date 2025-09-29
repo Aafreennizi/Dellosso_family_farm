@@ -1,0 +1,334 @@
+/* ------------------OVERALL PAGES CSS---------------------------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9f9f9;
+  color: #222;
+}
+
+header {
+  background: #fb8f42;
+  padding: 0;
+  margin-bottom: 32px;
+}
+
+.navbar {
+  /* display: flex; */
+  /* padding: 10px 40px; */
+margin: 0;
+padding: 0;
+}
+
+.logo {
+  width: 10%;
+  /* height: 40px; */
+  object-fit: contain;
+  margin-right: 2%;
+  float:left;
+}
+
+.navbar_ul {
+  list-style: none;
+  display: flex;
+  flex: center;
+  margin: 0;
+  padding: 0;
+  width: 88%;
+  /* background-color: lavender; */
+}
+
+.navbar_li {
+  display:inline-block;
+  margin: 0 5%;
+  width: 25%;
+  font-size: 14pt;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+.navbar_li_a {
+  text-decoration: none;
+  color: black ;
+}
+
+.navbar_li.active {
+  font-weight: bold;
+  border-bottom: 2px solid #222;
+}
+/*------------------- HOME PAGE CSS----------------------- */
+.jumbotron img {
+  width: 100%;
+  height: 220px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.aboutus {
+  float:left;
+  gap: 32px;
+  margin-bottom: 26px;
+  overflow-y: auto;
+}
+
+.history img {
+  float:left;
+  border-radius: 17px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.updates {
+  background: #fb8f42;
+  border-radius: 15px;
+  padding: 22px;
+  max-width: 220px;
+  margin-left: 42px;
+  max-height: 160px;
+  float: right;
+}
+
+/* ---------------------Event links section---------------------- */
+.pumkin_maze_link, .cherry_picking_link, .book_tickets_link {
+  float: left;
+  min-width: 190px;
+  text-align: center;
+  background: #fb8f42;
+  border-radius: 9px;
+  margin: 9px;
+  padding: 18px 0;
+  display: inline-block;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.pumkin_maze_link:hover, .cherry_picking_link:hover, .book_tickets_link:hover {
+  box-shadow: 0 4px 18px rgba(148, 148, 148, 0.11);
+}
+/* -------------------------Reach Us Section--------------------------- */
+.reachus {
+  margin-top: 100px;
+  margin-bottom: 20px;
+}
+.reach_us_link{
+ list-style: none;
+  display: flex;
+  flex: center;
+}
+.reach_us_map {
+  float: left;
+  width: 100%;
+  height: 128px;
+  border-radius: 8px;
+  margin-bottom: 11px;
+}
+
+.contactform {
+  background: #fb8f42;
+  border-radius: 13px;
+  padding: 20px;
+  max-width: 330px;
+}
+
+.contactform input,
+.contactform textarea {
+  width: 97%;
+  margin-bottom: 7px;
+  padding: 9px;
+  border-radius: 8px;
+  border: 1px solid #c2c2c2;
+  font-size: 1rem;
+}
+
+.contactform button {
+  width: 100%;
+  padding: 11px;
+  background: #222;
+  color: #fff;
+  border-radius: 8px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  font-size: 9pt;
+  margin-top: 9px;
+}
+/* -------------------EVENT PAGE CSS------------------------------ */
+.aboutevent {
+  margin-bottom: 19px;
+}
+
+.aboutevent h3 {
+  margin: 0 0 9px 0;
+  font-size: 11pt;
+}
+
+.aboutevent p {
+  font-size: 9pt;
+  margin-bottom: 8px;
+}
+
+.attractions {
+  margin-bottom: 19px;
+}
+
+.attractions ul {
+  list-style: disc;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 20px;
+  margin-left: 16px;
+}
+
+.attractions li {
+  margin-bottom: 7px;
+  font-size: 9pt;
+}
+
+/* --------------------------Vendors section grid------------------------------- */
+.vendors {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.vendors img {
+  width: 100%;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 9px;
+  background: #d8d8d8;
+}
+
+/* Dates & CTA */
+.datesthisseason {
+  margin-top: 18px;
+  margin-bottom: 22px;
+}
+
+.datesthisseason h3 {
+  font-size: 9pt;
+  margin: 7px 0;
+}
+
+.datesthisseason a {
+  background: #222;
+  color: #fff;
+  border-radius: 8px;
+  padding: 10px 22px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 6px;
+}
+/* ----------------------BOOK TICKETS CSS-------------------- */
+.bookinginfo {
+  background: #ededed;
+  border-radius: 28px;
+  padding: 38px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 40px;
+  max-width: 780px;
+}
+
+.selectevent,
+.classname,
+.classemail,
+.classphonenumber,
+.numberofpeople,
+.dates,
+.summary {
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+input, select {
+  font-size: 9pt;
+  padding: 9px 13px;
+  margin-top: 6px;
+  border-radius: 7px;
+  border: 1px solid #bababa;
+  width: 92%;
+  box-sizing: border-box;
+}
+
+.numberofpeople h4 {
+  margin-bottom: 8px;
+  font-size: 9pt;
+  font-weight: bold;
+}
+
+.numberofpeople label {
+  display: block;
+  margin: 4px 0 4px 14px;
+  font-size: 9pt;
+  color: #333;
+}
+
+.paymentinfo {
+  background: #ededed;
+  border-radius: 22px;
+  padding: 32px;
+  width: 360px;
+  height: fit-content;
+  margin-left: 26px;
+  display: inline-block;
+  vertical-align: top;
+}
+
+.Total {
+  font-size: 9pt;
+  margin-bottom: 18px;
+  background: #fff;
+  border-radius: 7px;
+  padding: 8px 14px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.acceptedpaymenttypes, .cardnumber,
+.cvv, .EXP {
+  margin-bottom: 17px;
+}
+
+.acceptedpaymenttypes img {
+  width: 110px;
+  margin-top: 7px;
+}
+
+.cardnumber input, .cvv input, .EXP input {
+  width: 96%;
+  font-size: 9pt;
+  margin-top: 7px;
+}
+
+.externalvendor, .finishpayment {
+  margin: 18px 0 0 0;
+}
+.externalvendor a, .finishpayment {
+  display: block;
+  background: #dedede;
+  border-radius: 8px;
+  padding: 11px;
+  text-align: center;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  margin-bottom: 8px;
+  transition: 0.15s;
+}
+.finishpayment {
+  background: #222;
+  color: #fff;
+  font-weight: bold;
+}
+.externalvendor a:hover, .finishpayment:hover {
+  background: #bcbcbc;
+  color: #111;
+}
+
